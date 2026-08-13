@@ -2647,6 +2647,28 @@ async function generateModels() {
 			contextWindow: CODEX_GPT_56_CONTEXT,
 			maxTokens: CODEX_MAX_TOKENS,
 		},
+		{
+			id: "gpt-daybreak-blue",
+			name: "Daybreak Blue",
+			api: "openai-codex-responses",
+			provider: "openai-codex",
+			baseUrl: CODEX_BASE_URL,
+			reasoning: true,
+            thinkingLevelMap: {
+                minimal: "low",
+                xhigh: "xhigh",
+                max: "max",
+            },
+			input: ["text", "image"],
+			cost: withOpenAiLongContextPricing({ input: 5, output: 30, cacheRead: 0.5, cacheWrite: 6.25 }),
+			contextWindow: CODEX_GPT_56_CONTEXT,
+			maxTokens: CODEX_MAX_TOKENS,
+            compat: {
+                supportsOpenAIGrammarTools: true,
+                supportsAdditionalTools: true,
+                supportsToolSearch: true,
+            },
+		},
 	];
 	allModels.push(...codexModels);
 
