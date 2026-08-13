@@ -1,0 +1,14 @@
+packages/ai/scripts/generate-models.ts
+  h_441bd1542c405a 2650-2671
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "c662212e066dce93a616a2d499bcb3ecc600d2a4",
+  "prompts": {},
+  "humans": {
+    "h_441bd1542c405a": {
+      "author": "cyan <cyan@cyan.fish>"
+    }
+  }
+}
